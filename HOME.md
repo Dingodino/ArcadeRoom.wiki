@@ -1,3 +1,4 @@
+
 # Overview
 ArcadeRoom is a GUI allowing management of old games.
 ArcadeRoom contains neither emulators nor games.
@@ -10,3 +11,5 @@ Services offered by ArcadeRoom are the following:
 * Play with your favorite emulators.
 * Custom your gui.
 * Play on Windows, MAC OS X and Linux.
+
+Refer to the wiki pages for more information.
