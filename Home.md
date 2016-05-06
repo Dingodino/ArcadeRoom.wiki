@@ -1,8 +1,7 @@
 
 ## Overview
-ArcadeRoom is a GUI allowing management of old games.
-ArcadeRoom contains neither emulators nor games.
-It only permits to launch games from most of emulator, by a simple setup. 
+ArcadeRoom is a GUI allowing management of old games. It contains neither emulators nor games.<br>
+ArcadeRoom permits, by a simple setup, to launch games from most of emulators. 
 
 Services offered by ArcadeRoom are the following:
 * Organize your games.
