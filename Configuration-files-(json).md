@@ -12,7 +12,7 @@ ArcadeRoom is plently configurable through json format files.<br>
 Following features can be configured:
 * <a href="#preferences">General preferences</a>
 * <a href="#platforms">Platform</a>
-* <a href="#styles">Application styles</a>
+* <a href="#appStyles">Application styles</a>
 
 <a name="preferences" />
 ## 2- General preferences
@@ -21,16 +21,16 @@ preferences.json
 
 The json preferences allows to configure the following:
 
-| **Feature**            | **Json tag**    |
-|------------------------|-----------------|
-|<a href="#coverSizeFactor">Cover size factor</a>| coverSizeFactor |
-|<a href="#language">Language</a>                | language        |
-|<a href="#layoutType">Layout type</a>           | layoutType      |
-|Display consoles        | showConsoles    |
-|Display No Covers games | showNoCovers    |
-|Display Status Bar      | showStatusBar   |
-|Display Tools Bar       | showToolsBar    |
-|ArcadeRoom Style        | style           |
+| **Feature**                                        | **Json tag**    |
+|----------------------------------------------------|-----------------|
+|<a href="#coverSizeFactor">Cover size factor</a>    | coverSizeFactor |
+|<a href="#language">Language</a>                    | language        |
+|<a href="#layoutType">Layout type</a>               | layoutType      |
+|<a href="#showConsoles">Display consoles</a>        | showConsoles    |
+|<a href="#showNoCovers">Display No Covers games</a> | showNoCovers    |
+|<a href="#showStatusBar">Display Status Bar</a>     | showStatusBar   |
+|<a href="#showToolsBar">Display Tools Bar</a>       | showToolsBar    |
+|<a href="#style">ArcadeRoom Style</a>               | style           |
 
 <a name="coverSizeFactor" />
 ### 2.1- Cover Size Factor
@@ -50,7 +50,6 @@ It can be adjusted using **TODO link to tools bar page**.
 DEFAULT VALUE en_english
 
 Allowing to choose the ArcadeRoom language.<br>
-Translation is set dynamically (no need to restart ArcadeRoom).
 Language can be choosen using **TODO link to preferences windows page**.
 
 | **Values**     | **Description**|
@@ -75,10 +74,74 @@ Layout type can be choosen using **TODO link to tools bar page**.
 | 3              | Horizontal (single line)         |
 | 4              | List                             |
 
+<a name="showConsoles" />
+### 2.4- Display consoles
+> JSON TAG  showConsoles  
+DEFAULT VALUE true
+
+Allowing to display consoles tab **TODO link to consoles tab page**.<br>
+It can be choosen using **TODO link to view menu page**.
+
+| **Values**    | **Description**    |
+|---------------|--------------------|
+| true          | Display            |
+| false         | No display         |
+
+<a name="showNoCovers" />
+### 2.5- Display no cover games
+> JSON TAG  showNoCovers  
+DEFAULT VALUE true
+
+Allowing to display no cover game in game tab **TODO link to game tab page**.<br>
+It can be choosen using **TODO link to Tools Bar page**.
+
+| **Values**    | **Description**    |
+|---------------|--------------------|
+| true          | Display            |
+| false         | No display         |
+
+<a name="showStatusBar" />
+### 2.6- Display Status Bar
+> JSON TAG  showStatusBar  
+DEFAULT VALUE true
+
+Allowing to display status bar **TODO link to status bar page**.<br>
+It can be choosen using **TODO link to view menu page**.
+
+| **Values**    | **Description**    |
+|---------------|--------------------|
+| true          | Display            |
+| false         | No display         |
+
+<a name="showToolsBar" />
+### 2.7- Display Tools Bar
+> JSON TAG  showToolsBar  
+DEFAULT VALUE true
+
+Allowing to display Tools Bar in game tab **TODO link to Tools Bar page**.<br>
+It can be choosen using **TODO link to view menu page**.
+
+| **Values**    | **Description**    |
+|---------------|--------------------|
+| true          | Display            |
+| false         | No display         |
+
+<a name="style" />
+### 2.8- Style
+> JSON TAG style  
+DEFAULT VALUE dark
+
+Allowing to choose the <a href="#appStyles">ArcadeRoom style</a> to be applied.<br>
+Style can be choosen using **TODO link to preferences windows page**.
+
+| **Values**                   | **Description**    |
+|------------------------------|--------------------|
+| Name of json style file <br> without extension  | Style to be applied|          
+
 <a name="platforms" />
 ## Platforms
 TODO
 
-<a name="styles" />
+<a name="appStyles" />
 ## Application styles
 TODO
