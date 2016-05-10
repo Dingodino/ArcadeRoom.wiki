@@ -139,7 +139,98 @@ Style can be choosen using **TODO link to preferences windows page**.
 | Name of json style file <br> without extension  | Style to be applied|          
 
 <a name="platforms" />
-## Platforms
+## 3- Platforms
+> FILENAME  
+[platform_name].json  
+with platform_name, the name of platform to be configured.
+
+The json platform file allows to configure the following:
+
+| **Feature**                                        | **Json tag**       |
+|----------------------------------------------------|--------------------|
+|<a href="#constructorName">Constructor name</a>     | constructor_name   |
+|<a href="#description">Description</a>              | description        |
+|<a href="#emulatorArguments">Emulator arguments</a> | emulator_arguments |
+|<a href="#emulatorPath">Emulator path</a>           | emulator_path      |
+|<a href="#iconHeight">Icon height</a>               | icon_height        |
+|<a href="#iconPath">Icon path</a>                   | icon_path          |
+|<a href="#name">Name</a>                            | name               |
+|<a href="#generation">Generation</a>                | generation         |
+|<a href="#romPath">Games path</a>                   | rom_path           |
+|<a href="#romExtensions">Games extension</a>        | rom_extensions     |
+|<a href="#screenshotUrls">Screenshot URL</a>        | screenshot_urls    |
+|<a href="#videoUrls">Video URL</a>                  | video_urls         |
+
+<a name="constructorName" />
+### 3.1- Constructor name
+> JSON TAG constructor_name  
+DEFAULT VALUE TODO
+TODO
+
+<a name="description" />
+### 3.2- Description
+> JSON TAG description  
+DEFAULT VALUE TODO
+TODO
+
+<a name="emulatorArguments" />
+### 3.3- Emulator arguments
+> JSON TAG emulator_arguments   
+DEFAULT VALUE TODO
+TODO
+
+<a name="emulatorPath" />
+### 3.4- Emulator path
+> JSON TAG emulator_path  
+DEFAULT VALUE TODO
+TODO
+
+<a name="iconHeight" />
+### 3.5- Icon height
+> JSON TAG icon_height  
+DEFAULT VALUE TODO
+TODO
+
+<a name="iconPath" />
+### 3.6- Icon path
+> JSON TAG icon_path   
+DEFAULT VALUE TODO
+TODO
+
+<a name="name" />
+### 3.7- Name
+> JSON TAG name  
+DEFAULT VALUE TODO
+TODO
+
+<a name="generation" />
+### 3.8- Generation
+> JSON TAG generation  
+DEFAULT VALUE TODO
+TODO
+
+<a name="romPath" />
+### 3.9- Games path 
+> JSON TAG rom_path  
+DEFAULT VALUE TODO
+TODO
+
+<a name="romExtensions" />
+### 3.10- Games extensions
+> JSON TAG rom_extensions  
+DEFAULT VALUE TODO
+TODO
+
+<a name="screenshotUrls" />
+### 3.11- Screenshot URL
+> JSON TAG screenshot_urls  
+DEFAULT VALUE TODO
+TODO
+
+<a name="videoUrls" />
+### 3.12- Video URL
+> JSON TAG video_urls  
+DEFAULT VALUE TODO
 TODO
 
 <a name="appStyles" />
