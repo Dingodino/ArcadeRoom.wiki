@@ -1,18 +1,55 @@
-TODO
+TODO : ADD SCREENSHOOT
 
-1. <a href="#titre1">Titre1</a>
-1. <a href="#titre2">Titre2</a>
-1. <a href="#titre3">Titre3</a>
-1. <a href="#titre4">Titre4</a>
+## Contents
+1. <a href="#overview">Overview</a>
+1. <a href="#create">Create a collection</a>
+1. <a href="#addDelete">Add or remove a game</a>
+1. <a href="#delete">Destroy a collection</a>
 
-<a name="titre1" />
-## Titre1
+<a name="overview" />
+## 1- Overview
+Collection allows to gather any games from any platforms to have a quick access.<br>
+It is usefull to group favorite games from a specific criteria : type, series or anything else.<br>
 
-<a name="titre2" />
-## Titre2
+Collection are available in collection tab.
 
-<a name="titre3" />
-## Titre3
+<a name="create" />
+## 2- Create a collection
+Collection can be created from collection tab doing the following:
+* Click on the "add" button.
+* Enter the collection name in the opening window.<br>
+Be careful that the entering name must not be the same than an existing collection.<br>
+In this case, the collection is not created.
 
-<a name="titre4" />
-## Titre4
+Any number of collections must be created.
+
+<a name="addDelete" />
+## 3- Add or remove a game from a collection
+
+<a name="addGame" />
+### 3.1- Add a game
+Any game from any platform must be added in the collection.<br>
+This is achieved to doing the following from the game tab:
+* Rigth click on the displayed game to add.
+* Click on "Add to [collectionName]" entry in the opening contextual menu,<br> 
+with [collectionName] the collection where the game is to be added. 
+
+Note that only one occurence of a game must be added per collection.
+
+<a name="removeGame" />
+### 3.2- Remove a game
+Game to remove must be previously added in the collection doing what is described in the <a href="#addGame">following part</a>.<br>
+
+Any added game must be removed.<br>
+This is achieved to doing the following from the collection tab or the game tab:
+* Right click on the game to remove.<br>
+* Click on "Remove from [collectionName]" entry in the opening contextual menu,<br> 
+with [collectionName] the collection where the game is to be removed. 
+
+<a name="delete" />
+## 4- Destroy a collection
+Collection to delete must be previously created doing what is described in the <a href="#create">following part</a>.<br>
+
+Collection can be deleted from collection tab doing the following:
+* Select the collection to remove by clicking on this name.
+* Click on the "delete" button.
