@@ -1,0 +1,45 @@
+TODO : ADD SCREENSHOOT
+
+## Contents
+1. <a href="#overview">Overview</a>
+1. <a href="#addRemove">Add or remove a platform</a>
+1. <a href="#configure">Configure a platform</a>
+
+<a name="overview" />
+## 1- Overview
+Platforms are the consoles available in ArcadeRoom.<br>
+They are displayed in a tree view sorting by the following criteria:
+* Alphabetic
+* Generation
+* Constructor<br>
+These criteria must be modified using the drop-down list located at the top of the tree view.
+
+When a platform is clicked, all available games are displayed in game tab (TODO refer to game tab page).
+
+Platforms are displayed in consoles tab.
+
+<a name="addRemove" />
+## 2- Add or remove a collection
+Add or remove a platform just consits to add or remove the matching platform json file.<br>
+At launch, ArcadeRoom scans all available platform json files to automatically displayed matching platforms.
+
+Refer to the [[following page|Configuration-files-(json)]] for more information on platform json files.
+
+<a name="configure" />
+## 3- Configure a platform
+Platform configuration is done with the two following ways:
+* Using 'Preferences' sub-menu.
+* Modifying platform json file.
+
+<a name="prefSubMenu" />
+###3.1- Preferences sub-menu
+The 'Preferences' sub-menu allows to configure only the following:
+* Emulator to use for the platform
+* Directory which contains the avalaible games for this platform
+
+TODO refer to preference page
+
+<a name="platJsonFile" />
+###3.2- Platform json file
+Modify the platform json file allowing to configure the whole platform.<br>
+Refer to the [[following page|Configuration-files-(json)]] for more information about platform json files content.
