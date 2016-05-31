@@ -1,12 +1,20 @@
 TODO
 
-1. <a href="#titre1">Titre1</a>
-1. <a href="#titre2">Titre2</a>
-1. <a href="#titre3">Titre3</a>
-1. <a href="#titre4">Titre4</a>
+## A
+## B
+## 
+## 
+## 
+## 
+## 
+## 
+## 
+## 
+## 
+## 
+## 
 
-<a name="titre1" />
-## Titre1
+[Game tools bar](https://github.com/Dingodino/ArcadeRoom/wiki/Organize-games#4--game-tools-bar)
 
 <a name="titre2" />
 ## Titre2
