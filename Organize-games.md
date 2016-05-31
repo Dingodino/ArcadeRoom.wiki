@@ -14,7 +14,7 @@ Games are displayed in game tab when:
 
 In these cases, all games contained in corresponding <a href="#configure">game directory</a> for the selected platform or collection are displayed.
 
-A tools bar allows to control game displaying in game tab.
+The <a href="#toolsBar">game tools bar</a> allows to control game displaying in game tab.
 
 <a name="addRemove" />
 ## 2- Add or remove a game
@@ -31,4 +31,19 @@ Refer to the [[following page|Configuration-files-(json)]] for more information 
 
 <a name="toolsBar" />
 ## 4- Game tools bar
-TODO
+Game tools bar allows to control game displaying.<br>
+It is componed of the following items:
+* A button to control display of no cover rom.
+* A slider to change game cover size.
+* A combobox to change game list layout.
+
+The following layouts are availables:
+* Grid with 3 columns.
+* Grid with 4 columns.
+* Grid with 5 columns.
+* Horizontal list.
+* Detailed list.
+
+Detailed list layout allows to give a rate for each game.
+
+TODO détailler un peu plus cette section
