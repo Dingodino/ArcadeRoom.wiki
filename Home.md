@@ -1,4 +1,6 @@
-
+<div align=center>
+<img src="http://www.arcaderoom.org/wiki/banner.jpg" title="ArcadeRoom" align="center"/>
+</div>
 ## Overview
 ArcadeRoom is a GUI allowing management of old games.<br>
 By a simple setup, it permits to launch games from most of emulators.<br>
