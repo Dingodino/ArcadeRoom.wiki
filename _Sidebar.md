@@ -1,4 +1,5 @@
 * [Home](https://github.com/Dingodino/ArcadeRoom/wiki)
+* [GUI overview](https://github.com/Dingodino/ArcadeRoom/wiki/GUI-overview)
 * [Platform](https://github.com/Dingodino/ArcadeRoom/wiki/Platform)
 * [Organize games](https://github.com/Dingodino/ArcadeRoom/wiki/Organize-games)
 * [Menu bar](https://github.com/Dingodino/ArcadeRoom/wiki/Menu-bar)
