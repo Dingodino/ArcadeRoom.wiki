@@ -84,7 +84,7 @@ Refer to the [[following page|Organize-games#4--game-tools-bar]] for more inform
 Check this item allow to display the status bar.<br>
 Unchek it to hide this bar.<br>
 
-TODO lien vers page status bar
+TODO lien vers page status bar.
 
 <a name="help" />
 ## 5- Menu Help
@@ -93,15 +93,16 @@ Help menu is componed of the following items:
 * <a href="#website">Website</a>
 * <a href="#about">About</a>
 
-<a name="dumentation" />
+<a name="documentation" />
 ### 5.1- Documentation item
-TNot yet impemented.
+Not yet impemented.
 
 <a name="website" />
 ### 5.2- Website item
-Not yet implemented
+Not yet implemented.
 
 <a name="about" />
 ### 5.3- About item
 Clicking this item allow to open the About window.<br>
-Refer to the [[following page|Preferences]] for more information about preferences windows.
+
+TODO lien vers page about bar.
