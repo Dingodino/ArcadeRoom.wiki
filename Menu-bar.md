@@ -24,18 +24,84 @@ File menu is componed of the following items:
 
 <a name="quit" />
 ### 2.1- Quit item
-Clicking thi item allowing to quit ArcadeRoom.<br>
+Clicking this item allow to quit ArcadeRoom.<br>
 All windows are closed.
 
 Note that running emulators are not exited.      
 
 <a name="edit" />
 ## 3- Menu Edit
+Edit menu is componed of the following items:
+* <a href="#undo">Undo</a>
+* <a href="#redo">Redo</a>
+* <a href="#preferences">Preferences</a>
 
+<a name="undo" />
+### 3.1- Undo item
+Clicking this item allow to cancel the last action done in ArcadeRoom.<br>
+All actions done before ArcadeRoom launching can be cancelled by successive clicks on Undo item.
+
+Action can be, for example, additon of a game in a collection.<br>
+TODO faire un lien vers les action possibles?
+
+<a name="redo" />
+### 3.2- Redo item
+Clicking this item allow to restore previous action cancelled by a click on Undo item.<br>
+All actions cancelled can be restored by successive clicks on Redo item.
+
+Action can be, for example, additon of a game in a collection.<br>
+TODO faire un lien vers les action possibles?
+
+<a name="preferences" />
+### 3.2- Preferences item
+Clicking this item allow to open the preferences windows.<br>
+Refer to the [[following page|Preferences]] for more information about preferences window.
 
 <a name="view" />
 ## 4- Menu View
+View menu allows to control element (tabs, bars) displayed by ArcadeRoom.<br>
+It is componed of the following items:
+* <a href="#consoles">Consoles</a>
+* <a href="#toolsBar">Tools Bar</a>
+* <a href="#statusBar">Status Bar</a>
 
+<a name="consoles" />
+### 4.1- Consoles item
+Check this item allow to display the console tab.<br>
+Unchek it to hide this tab.<br>
+
+Refer to the [[following page|Platform]] for more information about console tab.
+
+<a name="toolsBar" />
+### 4.2- Tools Bar item
+Check this item allow to display the game tools bar.<br>
+Unchek it to hide this bar.<br>
+
+Refer to the [[following page|Organize-games#4--game-tools-bar]] for more information about game tools bar.
+
+<a name="statusBar" />
+### 4.1- Status Bar item
+Check this item allow to display the status bar.<br>
+Unchek it to hide this bar.<br>
+
+TODO lien vers page status bar
 
 <a name="help" />
-## 4- Menu Help
+## 5- Menu Help
+Help menu is componed of the following items:
+* <a href="#documentation">Documentation</a>
+* <a href="#website">Website</a>
+* <a href="#about">About</a>
+
+<a name="dumentation" />
+### 5.1- Documentation item
+TNot yet impemented.
+
+<a name="website" />
+### 5.2- Website item
+Not yet implemented
+
+<a name="about" />
+### 5.3- About item
+Clicking this item allow to open the About window.<br>
+Refer to the [[following page|Preferences]] for more information about preferences windows.
