@@ -4,6 +4,7 @@ TODO : ADD SCREENSHOOT
 1. <a href="#overview">Overview</a>
 1. <a href="#create">Create a collection</a>
 1. <a href="#addDelete">Add or remove a game</a>
+1. <a href="#search">Search a collection</a>
 1. <a href="#delete">Destroy a collection</a>
 
 <a name="overview" />
@@ -46,8 +47,16 @@ This is achieved to doing the following from the collection tab or the game tab:
 * Click on "Remove from [collectionName]" entry in the opening contextual menu,<br> 
 with [collectionName] the collection where the game is to be removed. 
 
+<a name="search" />
+## 4- Search a collection
+A search bar is available on bottom of collection tab.<br>
+It simply allows to highlight the first collection which contains the entered characters.<br>
+First collection is from the top to the bottom of collection tab.
+
+Press enter key is necessary to apply the search.
+
 <a name="delete" />
-## 4- Destroy a collection
+## 5- Destroy a collection
 Collection to delete must be previously created doing what is described in the <a href="#create">following part</a>.<br>
 
 Collection can be deleted from collection tab doing the following:
