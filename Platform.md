@@ -4,6 +4,7 @@ TODO : ADD SCREENSHOOT
 1. <a href="#overview">Overview</a>
 1. <a href="#addRemove">Add or remove a platform</a>
 1. <a href="#configure">Configure a platform</a>
+1. <a href="#search">Search a platform</a>
 
 <a name="overview" />
 ## 1- Overview
@@ -43,3 +44,10 @@ TODO refer to preference page
 ###3.2- Platform json file
 Modify the platform json file allowing to configure the whole platform.<br>
 Refer to the [[following page|Configuration-files-(json)]] for more information about platform json files content.
+
+<a name="search" />
+## 4- Search a platform
+A search bar is available on bottom of platform tab.<br>
+It simply allows to highlight the first platform which contains the entered characters.<br>
+First platform is from the top to the bottom according to the platform sorting criteria.<br>
+Press enter key is necessary to apply the search.
