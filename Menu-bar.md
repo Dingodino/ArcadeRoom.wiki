@@ -9,13 +9,13 @@ WRITING IN PROGRESS
 
 <a name="overview" />
 ## 1- Overview
-ArcadeRoom menu bar contents the following menu:
+ArcadeRoom menu bar contents the following menus:
 * <a href="#file">File</a>
 * <a href="#edit">Edit</a>
 * <a href="#view">View</a>
 * <a href="#help">Help</a>
 
-Each of them are presented below.
+Each of them is presented below.
 
 <a name="file" />
 ## 2- Menu File
