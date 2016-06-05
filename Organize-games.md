@@ -5,6 +5,7 @@ TODO : ADD SCREENSHOOT
 1. <a href="#addRemove">Add or remove a game</a>
 1. <a href="#configure">Configure a game directory</a>
 1. <a href="#toolsBar">Game tools bar</a>
+1. <a href="#search">Search a game</a>
 
 <a name="overview" />
 ## 1- Overview
@@ -47,3 +48,10 @@ The following layouts are availables:
 Detailed list layout allows to give a rate for each game.
 
 TODO détailler un peu plus cette section
+
+<a name="search" />
+## 5- Search a game
+A search bar is available on bottom of game tab.<br>
+It simply allows to filter the displayed games according to the entered characters.<br>
+
+Press enter key is necessary to apply the search.
