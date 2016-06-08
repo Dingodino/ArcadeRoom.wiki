@@ -1,4 +1,5 @@
 * [Home](https://github.com/Dingodino/ArcadeRoom/wiki)
+* [Install](https://github.com/Dingodino/ArcadeRoom/wiki/Install)
 * [Usage and package](https://github.com/Dingodino/ArcadeRoom/wiki/Usage-and-packages)
 * [GUI overview](https://github.com/Dingodino/ArcadeRoom/wiki/GUI-overview)
 * [Platform](https://github.com/Dingodino/ArcadeRoom/wiki/Platform)
