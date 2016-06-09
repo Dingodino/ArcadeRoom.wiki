@@ -1,5 +1,3 @@
-TODO : ADD SCREENSHOOT
-
 ## Contents
 1. <a href="#overview">Overview</a>
 1. <a href="#addRemove">Add or remove a platform</a>
@@ -13,11 +11,20 @@ They are displayed in a tree view sorting by the following criteria:
 * Alphabetic
 * Generation
 * Constructor<br>
+
 These criteria must be modified using the drop-down list located at the top of the tree view.
 
-When a platform is clicked, all available games are displayed in game tab (TODO refer to game tab page).
+When a platform is clicked, all available games are displayed in game tab (refer to [[following page|Organize-games]]).
 
 Platforms are displayed in consoles tab.
+
+<div align=center>
+<img src="http://www.arcaderoom.org/wiki/platform_tab.png" title="platformTab" align="center"/>
+</div>
+
+1. [[Tree view sorting drop-down list|Platform#1--overview]]
+1. [[Platform tree view|Platform#1--overview]]
+1. [[Platform search bar|Platform#4--search-a-platform]]
 
 <a name="addRemove" />
 ## 2- Add or remove a collection
