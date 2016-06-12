@@ -38,7 +38,7 @@ The json preferences allows to configure the following:
 DEFAULT VALUE 1
 
 Allowing to size the diplayed game covers by applying a scale factor.<br>
-It can be adjusted using **TODO link to tools bar page**.
+It can be adjusted using [[game tools bar|Organize-games#4--game-tools-bar]].
 
 | **Values**                  | **Description**         |
 |-----------------------------|-------------------------|
@@ -50,7 +50,7 @@ It can be adjusted using **TODO link to tools bar page**.
 DEFAULT VALUE en_english
 
 Allowing to choose the ArcadeRoom language.<br>
-Language can be choosen using **TODO link to preferences windows page**.
+Language can be choosen using [[preference window|Preferences]].
 
 | **Values**     | **Description**|
 |----------------|----------------|
@@ -64,7 +64,7 @@ Language can be choosen using **TODO link to preferences windows page**.
 DEFAULT VALUE 0
 
 Allowing to choose the layout for game displayed in game tab **TODO link to game tab page**.<br>
-Layout type can be choosen using **TODO link to tools bar page**.
+Layout type can be choosen using [[game tools bar|Organize-games#4--game-tools-bar]].
 
 | **Values**     | **Description**                  |
 |----------------|----------------------------------|
@@ -79,8 +79,8 @@ Layout type can be choosen using **TODO link to tools bar page**.
 > JSON TAG  showConsoles  
 DEFAULT VALUE true
 
-Allowing to display consoles tab **TODO link to consoles tab page**.<br>
-It can be choosen using **TODO link to view menu page**.
+Allowing to display [[console tab|Platform]].<br>
+It can be choosen using [[view menu|Menu-bar#4--menu-view]].
 
 | **Values**    | **Description**    |
 |---------------|--------------------|
@@ -92,8 +92,8 @@ It can be choosen using **TODO link to view menu page**.
 > JSON TAG  showNoCovers  
 DEFAULT VALUE true
 
-Allowing to display no cover game in game tab **TODO link to game tab page**.<br>
-It can be choosen using **TODO link to Tools Bar page**.
+Allowing to display no cover game in [[game tab|Organize-games]].<br>
+It can be choosen using [[game tools bar|Organize-games#4--game-tools-bar]].
 
 | **Values**    | **Description**    |
 |---------------|--------------------|
@@ -106,7 +106,7 @@ It can be choosen using **TODO link to Tools Bar page**.
 DEFAULT VALUE true
 
 Allowing to display status bar **TODO link to status bar page**.<br>
-It can be choosen using **TODO link to view menu page**.
+It can be choosen using [[view menu|Menu-bar#4--menu-view]].
 
 | **Values**    | **Description**    |
 |---------------|--------------------|
@@ -118,8 +118,8 @@ It can be choosen using **TODO link to view menu page**.
 > JSON TAG  showToolsBar  
 DEFAULT VALUE true
 
-Allowing to display Tools Bar in game tab **TODO link to Tools Bar page**.<br>
-It can be choosen using **TODO link to view menu page**.
+Allowing to display [[the tools bar|Organize-games#4--game-tools-bar]] in game tab.<br>
+It can be choosen using [[view menu|Menu-bar#4--menu-view]].
 
 | **Values**    | **Description**    |
 |---------------|--------------------|
@@ -132,7 +132,7 @@ It can be choosen using **TODO link to view menu page**.
 DEFAULT VALUE dark
 
 Allowing to choose the <a href="#appStyles">ArcadeRoom style</a> to be applied.<br>
-Style can be choosen using **TODO link to preferences windows page**.
+Style can be choosen using [[preference window|Preferences]].
 
 | **Values**                                      | **Description**    |
 |-------------------------------------------------|--------------------|
@@ -218,7 +218,7 @@ Path can be an absolute or a relative path from ArcadeRoom launching directory.
 > JSON TAG icon_height  
 DEFAULT VALUE N.A.
 
-Height of icon to be displayed in console tab for the platform **TODO link to console tab page**.
+Height of icon to be displayed in [[console tab|Platform]] for the platform.
 
 | **Values**                  | **Description**         |
 |-----------------------------|-------------------------|
@@ -229,7 +229,7 @@ Height of icon to be displayed in console tab for the platform **TODO link to co
 > JSON TAG icon_path   
 DEFAULT VALUE N.A.
 
-Path to the icon to be displayed in console tab for the platform **TODO link to console tab page**.<br>
+Path to the icon to be displayed in [[console tab|Platform]] for the platform.<br>
 It must contain the icon name (with extension if exists).<br>
 Path can be an absolute or a relative path from ArcadeRoom launching directory.
 
@@ -242,7 +242,7 @@ Path can be an absolute or a relative path from ArcadeRoom launching directory.
 > JSON TAG icon_width  
 DEFAULT VALUE N.A.
 
-Width of icon to be displayed in console tab for the platform **TODO link to console tab page**.<br>
+Width of icon to be displayed in [[console tab|Platform]] for the platform.<br>
 
 | **Values**                  | **Description**         |
 |-----------------------------|-------------------------|
