@@ -324,5 +324,5 @@ DEFAULT VALUE TODO
 **TODO**
 
 <a name="appStyles" />
-## Application styles
+## 4-Application styles
 TODO
