@@ -11,7 +11,13 @@ A download link allows to automatically get files related to the used platform (
 
 <a name="window" />
 ## 2- Windows installation
-TODO
+ArcadeRoom setup file must downloaded as indicated <a href="#get">above</a>.<br>
+
+Launch ArcadeRoom setup file (ArcadeRoomSetup.exe)
+
+Follow the install instructions.
+
+**TODO** particularités et indiquer comment lancer ArcadeRoom (raccourcis et/ou localisation dossier d'install).
 
 <a name="linux" />
 ## 3- Linux installation
