@@ -13,8 +13,8 @@
 1. [[Game tools bar|Organize-games#4--game-tools-bar]]
 1. [[Game display area|Organize-games]]
 1. [[Game search bar|Organize-games#5--search-a-game]]
-1. Status bar
+1. [[Status bar|Status bar]]
 
-TODO : update lien overview tab
+**TODO : update lien overview tab**
+
 TODO : voit pas le contenu onglet collection et overview
-TODO : lien status bar
