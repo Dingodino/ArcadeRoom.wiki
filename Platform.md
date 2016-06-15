@@ -27,7 +27,7 @@ Platforms are displayed in consoles tab.
 1. [[Platform search bar|Platform#4--search-a-platform]]
 
 <a name="addRemove" />
-## 2- Add or remove a collection
+## 2- Add or remove a platform
 Add or remove a platform just consits to add or remove the matching platform json file.<br>
 At launch, ArcadeRoom scans all available platform json files to automatically displayed matching platforms.
 
