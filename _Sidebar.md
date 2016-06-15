@@ -4,6 +4,7 @@
 * [Platform](https://github.com/Dingodino/ArcadeRoom/wiki/Platform)
 * [Organize games](https://github.com/Dingodino/ArcadeRoom/wiki/Organize-games)
 * [Menu bar](https://github.com/Dingodino/ArcadeRoom/wiki/Menu-bar)
+* [Status bar](https://github.com/Dingodino/ArcadeRoom/wiki/Status-bar)
 * [Preferences](https://github.com/Dingodino/ArcadeRoom/wiki/Preferences)
 * [Collection](https://github.com/Dingodino/ArcadeRoom/wiki/Collection)
 * [Configuration files (json)](https://github.com/Dingodino/ArcadeRoom/wiki/Configuration-files-(json))
