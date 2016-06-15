@@ -19,7 +19,7 @@ The <a href="#toolsBar">game tools bar</a> allows to control game displaying in 
 
 <a name="addRemove" />
 ## 2- Add or remove a game
-Add or remove a game just consits to add or remove the game from the configured <a href="#configure">game directory</a><br>
+Add or remove a game just consits to add or remove the game from the configured <a href="#configure">game directory</a>.<br>
 
 At launch, ArcadeRoom scans the configured game directory to automatically displayed all available games.
 
