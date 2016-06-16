@@ -1,5 +1,3 @@
-TODO : ADD SCREENSHOOT
-
 ## Contents
 1. <a href="#overview">Overview</a>
 1. <a href="#addRemove">Add or remove a game</a>
@@ -16,6 +14,14 @@ Games are displayed in game tab when:
 In these cases, all games contained in corresponding <a href="#configure">game directory</a> for the selected platform or collection are displayed.
 
 The <a href="#toolsBar">game tools bar</a> allows to control game displaying in game tab.
+
+Game tab content is the following:
+<div align=center>
+<img src="http://www.arcaderoom.org/wiki/game_tab.png" title="gameTab" align="center"/>
+</div>
+1. [[Game tools bar|Organize-games#4--game-tools-bar]]
+1. [[Game display area|Organize-games#1--overview]]
+1. [[Game search bar|Organize-games#5--search-a-game]]
 
 <a name="addRemove" />
 ## 2- Add or remove a game
