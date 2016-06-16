@@ -18,6 +18,7 @@ When a platform is clicked, all available games are displayed in game tab (refer
 
 Platforms are displayed in consoles tab.
 
+Console tab content is the following:
 <div align=center>
 <img src="http://www.arcaderoom.org/wiki/platform_tab.png" title="platformTab" align="center"/>
 </div>
