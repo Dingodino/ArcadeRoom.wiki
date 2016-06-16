@@ -17,7 +17,7 @@ Launch ArcadeRoom setup file (ArcadeRoomSetup.exe)
 
 Follow the install instructions.
 
-**TODO** particularités et indiquer comment lancer ArcadeRoom (raccourcis et/ou localisation dossier d'install).
+By default, the install directory is "C:\Program Files (x86)\ArcadeRoom". You can launch ArcadeRoom by double-clicking the desktop shortcuts or ArcadeRoom.exe file in install directory.
 
 <a name="linux" />
 ## 3- Linux installation
@@ -33,4 +33,8 @@ The following command can be used:
 
 <a name="mac" />
 ## 4- Mac Installation
-TODO
+ArcadeRoom dmg file must downloaded as indicated <a href="#get">above</a>.<br>
+
+Open ArcadeRoom dmg and drag'n'drop ArcadeRoom application to Applications.<br>
+
+Launch ArcadeRoom by clicking on the software in Applications.
