@@ -2,6 +2,7 @@
 * [Install](https://github.com/Dingodino/ArcadeRoom/wiki/Install)
 * [GUI overview](https://github.com/Dingodino/ArcadeRoom/wiki/GUI-overview)
 * [Platform](https://github.com/Dingodino/ArcadeRoom/wiki/Platform)
+* [Console overview](https://github.com/Dingodino/ArcadeRoom/wiki/console-overview)
 * [Organize games](https://github.com/Dingodino/ArcadeRoom/wiki/Organize-games)
 * [Menu bar](https://github.com/Dingodino/ArcadeRoom/wiki/Menu-bar)
 * [Status bar](https://github.com/Dingodino/ArcadeRoom/wiki/Status-bar)
