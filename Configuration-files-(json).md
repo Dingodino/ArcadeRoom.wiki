@@ -253,7 +253,7 @@ Width of icon to be displayed in [[console tab|Platform]] for the platform.<br>
 > JSON TAG image_path   
 DEFAULT VALUE N.A.
 
-Path to the image to be displayed in overview tab for the platform **TODO link to overview tab page**.<br>
+Path to the image to be displayed in [[overview tab|Console-overview]] for the platform.<br>
 It must contain the image name (with extension if exists).<br>
 Path can be an absolute or a relative path from ArcadeRoom launching directory.
 
