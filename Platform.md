@@ -42,11 +42,10 @@ Platform configuration is done with the two following ways:
 
 <a name="prefSubMenu" />
 ###3.1- Preferences sub-menu
-The 'Preferences' sub-menu allows to configure only the following:
+The [[Preferences|Menu-bar#32--preferences-item]] sub-menu allows to open the [[preferences window|Preferences]].<br>
+This permits to configure only the following for a platform:
 * Emulator to use for the platform
 * Directory which contains the avalaible games for this platform
-
-TODO refer to preference page
 
 <a name="platJsonFile" />
 ###3.2- Platform json file
