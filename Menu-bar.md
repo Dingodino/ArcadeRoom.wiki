@@ -17,6 +17,12 @@ ArcadeRoom menu bar contents the following menus:
 
 Each of them is presented below.
 
+Menu bar is the following:
+<div align=center>
+<img src="http://www.arcaderoom.org/wiki/menu_bar.png" title="menuBar" align="left"/>
+</div>
+<br>
+
 <a name="file" />
 ## 2- Menu File
 File menu is componed of the following items:
