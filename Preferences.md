@@ -1,5 +1,4 @@
-TODO sreenshot
-
+## Contents
 1. <a href="#overview">Overview</a>
 1. <a href="#generalTab">General tab</a>
 1. <a href="#platformsTab">Platforms tab</a>
@@ -14,6 +13,30 @@ It contains the following:
  - <a href="#buttonsBar">Buttons bar</a>
 
 This windows is opened through the [[edit menu|Menu-Bar#32--preferences-item]] of ArcadeRoom menu bar.
+
+Preferences windos is the following:<br>
+**General tab**
+<div align=center>
+<img src="http://www.arcaderoom.org/wiki/preferences_window_general.png" title="preferencesWindowGeneral" align="center"/>
+</div>
+
+1. <a href="#generalTab">General tab</a>
+1. <a href="#platformsTab">Platforms tab</a>
+1. <a href="#styleList">Style drop-down list</a>
+1. <a href="#languageList">Language drop-down list</a>
+1. <a href="#buttonsBar">Buttons bar</a>
+
+**Platfroms tab**
+<div align=center>
+<img src="http://www.arcaderoom.org/wiki/preferences_window_platforms.png" title="preferencesWindowPlatforms" align="center"/>
+</div>
+
+1. <a href="#platformList">Platforms drop-down list</a>
+1. <a href="#emulatorField">Current emulator path field</a>
+1. <a href="#emulatorField">Choose emulator path field</a>
+1. <a href="#gameField">Current roms path field</a>
+1. <a href="#gameField">Choose roms path field</a>
+
 
 <a name="generalTab" />
 ## 2- General tab
