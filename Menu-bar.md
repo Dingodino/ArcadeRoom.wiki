@@ -85,10 +85,8 @@ Refer to the [[following page|Organize-games#4--game-tools-bar]] for more inform
 
 <a name="statusBar" />
 ### 4.1- Status Bar item
-Check this item allow to display the status bar.<br>
+Check this item allow to display the [[status bar|Status-bar]].<br>
 Unchek it to hide this bar.<br>
-
-TODO lien vers page status bar.
 
 <a name="help" />
 ## 5- Menu Help
@@ -108,5 +106,7 @@ Not yet implemented.
 <a name="about" />
 ### 5.3- About item
 Clicking this item allow to open the About window.<br>
-
-TODO lien vers page about bar.
+This window gives mostly the following information:
+ - ArcadeRoom version
+ - Authors
+ - Dates (creation and last modification).
