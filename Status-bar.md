@@ -13,6 +13,12 @@ ArcadeRoom status bar gives the following statistics:
 
 Each of them is presented below.
 
+Status bar is the following:
+<div align=center>
+<img src="http://www.arcaderoom.org/wiki/status_bar.png" title="statusBar" align="left"/>
+</div>
+<br>
+
 <a name="console" />
 ## 2- Consoles statistic
 This statistics gives the number of consoles availables on ArcadeRoom.<br>
