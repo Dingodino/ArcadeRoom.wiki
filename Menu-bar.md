@@ -1,5 +1,3 @@
-WRITING IN PROGRESS
-
 ## Contents
 1. <a href="#overview">Overview</a>
 1. <a href="#file">Menu File</a>
