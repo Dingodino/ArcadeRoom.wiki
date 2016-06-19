@@ -15,7 +15,7 @@ Collection are available in collection tab.<br>
 Collection tab is the following:<br>
 <div align=center>
 <img src="http://www.arcaderoom.org/wiki/collection_tab.png" title="collection_tab" align="left"/>
-</div>
+</div><br>
 
 1. <a href="#overview">Collection list</a>
 1. <a href="#create">Add collection button</a>
