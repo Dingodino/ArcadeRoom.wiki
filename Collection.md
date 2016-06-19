@@ -1,5 +1,3 @@
-TODO : ADD SCREENSHOOT
-
 ## Contents
 1. <a href="#overview">Overview</a>
 1. <a href="#create">Create a collection</a>
@@ -12,7 +10,17 @@ TODO : ADD SCREENSHOOT
 Collection allows to gather any games from any platforms to have a quick access.<br>
 It is usefull to group favorite games from a specific criteria : type, series or anything else.<br>
 
-Collection are available in collection tab.
+Collection are available in collection tab.<br>
+
+Collection tab is the following:<br>
+<div align=center>
+<img src="http://www.arcaderoom.org/wiki/collection_tab.png" title="collection_tab" align="left"/>
+</div>
+
+1. <a href="#overview">Collection list</a>
+1. <a href="#create">Add collection button</a>
+1. <a href="#delete">Delete collection button</a>
+1. <a href="#search">Collection search bar</a>
 
 <a name="create" />
 ## 2- Create a collection
