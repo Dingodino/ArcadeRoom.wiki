@@ -14,7 +14,7 @@ It contains the following:
 
 This windows is opened through the [[edit menu|Menu-Bar#32--preferences-item]] of ArcadeRoom menu bar.
 
-Preferences windos is the following:<br>
+Preferences window is the following:<br>
 **General tab**
 <div align=center>
 <img src="http://www.arcaderoom.org/wiki/preferences_window_general.png" title="preferencesWindowGeneral" align="center"/>
