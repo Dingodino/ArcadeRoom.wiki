@@ -1,5 +1,6 @@
 TODO
 ## A
+[About](https://github.com/Dingodino/ArcadeRoom/wiki/Menu-bar#53--about-item)
 ## B
 ## C
 [Collection](https://github.com/Dingodino/ArcadeRoom/wiki/Collection)
